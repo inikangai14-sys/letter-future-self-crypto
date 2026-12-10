@@ -24,13 +24,13 @@ Dear future me — During the crash of August 2025 I checked the price forty-one
 
 Dear future me — I held my AVAX through a 70% drop for eleven months, then sold it on a Tuesday. It doubled by Friday. The lesson wasn't patience or impatience — it was that I never decided what "enough" meant, so fear decided for me. Now every coin I buy comes with a written exit: a price, a date, a reason. If you're holding and hurting, read the note. The calm version of us wrote it. Love, me.
 
-## V6 — REVERSAL: holding was the mistake
+## V6 — REVERSAL: holding was the mistake (runner-up)
 
 Dear future me — The crowd told me holding was brave, so I held 3.2 SOL from $180 all the way to $22 and called it conviction. It wasn't. It was pride wearing a nicer name. The lesson: sometimes the brave thing is admitting you're wrong while there's still something left to save. Now I sell a little when I'm scared and a little when I'm greedy. Letting go is also a kind of holding on. Love, me.
 
-## V7 — REVERSAL: fear dressed as wisdom
+## V7 — REVERSAL: fear dressed as wisdom — FINAL
 
-Dear future me — I sold my Bitcoin at $31,000 in March 2024 because it felt wise, and wisdom cost me the run to $97,000. Fear and wisdom sound exactly alike at 3 a.m. — that's the lesson. Now I write my sell price down before I buy, when I'm calm and nobody's shouting. If you're reading this in a crash, trust the note, not the night. The calm version of us already decided. Love, me.
+Dear future me — I sold my Bitcoin at $31,000 in the summer of 2023 because it felt wise, and wisdom cost me the run to $97,000. Fear and wisdom sound exactly alike at 3 a.m. — that's the lesson. Now I write my sell price down before I buy, when I'm calm and nobody's shouting. If you're reading this in a crash, trust the note, not the night. The calm version of us already decided. Love, me.
 
 ## V8 — The airdrop pizza money
 
@@ -54,8 +54,17 @@ Dear future me — I called myself diamond hands and wore it like a badge while 
 
 ## Choice
 
-FINAL: V6 (reversal). It inverts the stock "hold forever" advice with a named,
-numbered moment (3.2 SOL, $180 → $22), a plain lesson (pride, not conviction),
-a concrete change (sell a little scared, a little greedy), and a closing
-callback that IS the thesis — "Letting go is also a kind of holding on" —
-a double meaning: holding on to the lesson, and holding on to what's left.
+FINAL: V7 (reversal, with one date fix: "in March 2024" → "in the summer
+of 2023" — Bitcoin at $31,000 was mid-2023; by March 2024 it was already
+~$60k+). It inverts the stock "hold forever" advice with a named, numbered
+moment (Bitcoin sold at $31,000, run to $97,000 missed), a plain lesson
+(fear and wisdom sound exactly alike at 3 a.m.), a concrete, repeatable
+change (write the sell price down before buying, when calm), and a closing
+callback that IS the thesis — "trust the note, not the night" — the calm
+version of us already decided.
+
+Runner-up: V6 (reversal, holding was the mistake). Jury R1 scored it 87%
+overall but it lost pairwise to V1, V5 and V7 on Clarity: "sell a little
+when I'm scared and a little when I'm greedy" is too vague to repeat as a
+rule. V7 won the internal comparison (91%) as the only opposite-mistake
+story — selling too early, not holding too long.

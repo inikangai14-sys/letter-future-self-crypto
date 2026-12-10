@@ -10,17 +10,17 @@ bounty on [make.fun](https://make.fun).
 
 ## The letter
 
-> Dear future me — The crowd told me holding was brave, so I held 3.2 SOL
-> from $180 all the way to $22 and called it conviction. It wasn't. It was
-> pride wearing a nicer name. The lesson: sometimes the brave thing is
-> admitting you're wrong while there's still something left to save. Now I
-> sell a little when I'm scared and a little when I'm greedy. Letting go is
-> also a kind of holding on. Love, me.
+> Dear future me — I sold my Bitcoin at $31,000 in the summer of 2023
+> because it felt wise, and wisdom cost me the run to $97,000. Fear and
+> wisdom sound exactly alike at 3 a.m. — that's the lesson. Now I write my
+> sell price down before I buy, when I'm calm and nobody's shouting. If
+> you're reading this in a crash, trust the note, not the night. The calm
+> version of us already decided. Love, me.
 
 ## How it works
 
 `main.py` (standard library only) writes the letter as plain text to
-`entry.txt` — 397 characters, no trailing newline. It supports both
+`entry.txt` — 393 characters, no trailing newline. It supports both
 directory conventions: `MAKEFUN_INPUT_DIR` / `MAKEFUN_OUTPUT_DIR` and
 `/input` / `/output`.
 

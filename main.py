@@ -2,11 +2,12 @@
 
 Writes a single letter (plain text, no trailing newline) to entry.txt.
 
-The letter is the reversal variant: holding was the mistake. It names one
-specific moment (3.2 SOL held from $180 down to $22), states the lesson
-plainly (pride wearing the name of conviction), says what changed now
-(sell a little scared, a little greedy), and closes on a callback that is
-the thesis itself: letting go is also a kind of holding on.
+The letter is the reversal variant: selling was the mistake. It names one
+specific moment (Bitcoin sold at $31,000 in the summer of 2023, before the
+run to $97,000), states the lesson plainly (fear and wisdom sound exactly
+alike at 3 a.m.), says what changed now (write the sell price down before
+buying, when calm), and closes on a callback that is the thesis itself:
+trust the note, not the night.
 
 Standard library only. Supports both directory conventions:
 MAKEFUN_INPUT_DIR / MAKEFUN_OUTPUT_DIR and /input / /output.
@@ -15,13 +16,12 @@ MAKEFUN_INPUT_DIR / MAKEFUN_OUTPUT_DIR and /input / /output.
 import os
 
 LETTER = (
-    "Dear future me — The crowd told me holding was brave, so I held "
-    "3.2 SOL from $180 all the way to $22 and called it conviction. "
-    "It wasn't. It was pride wearing a nicer name. The lesson: sometimes "
-    "the brave thing is admitting you're wrong while there's still "
-    "something left to save. Now I sell a little when I'm scared and a "
-    "little when I'm greedy. Letting go is also a kind of holding on. "
-    "Love, me."
+    "Dear future me — I sold my Bitcoin at $31,000 in the summer of 2023 "
+    "because it felt wise, and wisdom cost me the run to $97,000. Fear and "
+    "wisdom sound exactly alike at 3 a.m. — that's the lesson. Now I write "
+    "my sell price down before I buy, when I'm calm and nobody's shouting. "
+    "If you're reading this in a crash, trust the note, not the night. The "
+    "calm version of us already decided. Love, me."
 )
 
 
